@@ -8,19 +8,100 @@
     content="Dafsan Asansör; konut, ticari ve endüstriyel projelerde asansör kurulum, modernizasyon, bakım ve arıza onarım hizmetleri sunan 20 yılı aşkın deneyimli asansör firmasıdır.">
   <meta name="keywords"
     content="asansör firması, asansör bakımı, asansör kurulumu, asansör modernizasyonu, yük asansörü, dafsan asansör, istanbul asansör şirketi">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Dafsan Asansör">
   <title>Dafsan Asansör – Güvenli Yükseliş</title>
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://www.dafsanasansor.com.tr/">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="apple-touch-icon" href="logo.png">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dafsan Asansör – Güvenli Yükseliş">
+  <meta property="og:description" content="Dafsan Asansör; konut, ticari ve endüstriyel projelerde asansör kurulum, modernizasyon, bakım ve arıza onarım hizmetleri sunan 20 yılı aşkın deneyimli asansör firmasıdır.">
+  <meta property="og:image" content="https://www.dafsanasansor.com.tr/logo.png">
+  <meta property="og:url" content="https://www.dafsanasansor.com.tr/">
+  <meta property="og:site_name" content="Dafsan Asansör">
+  <meta property="og:locale" content="tr_TR">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Dafsan Asansör – Güvenli Yükseliş">
+  <meta name="twitter:description" content="Dafsan Asansör; konut, ticari ve endüstriyel projelerde asansör kurulum, modernizasyon, bakım ve arıza onarım hizmetleri sunan 20 yılı aşkın deneyimli asansör firmasıdır.">
+  <meta name="twitter:image" content="https://www.dafsanasansor.com.tr/logo.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
     href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@300;400;500;600&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Dafsan Asansör",
+    "description": "Konut, ticari ve endüstriyel projelerde asansör kurulum, modernizasyon, bakım ve arıza onarım hizmetleri sunan 20 yılı aşkın deneyimli asansör firması.",
+    "url": "https://www.dafsanasansor.com.tr",
+    "logo": "https://www.dafsanasansor.com.tr/logo.png",
+    "image": "https://www.dafsanasansor.com.tr/logo.png",
+    "telephone": "+905397812172",
+    "email": "bilgi@dafsanasansor.com.tr",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Yalı Mahallesi Tırpan sokak No:3/3",
+      "addressLocality": "Maltepe",
+      "addressRegion": "İstanbul",
+      "addressCountry": "TR"
+    },
+    "openingHours": "Mo-Sa 08:00-18:00",
+    "foundingDate": "2005",
+    "areaServed": "İstanbul",
+    "priceRange": "$$",
+    "sameAs": []
+  }
+  </script>
 </head>
 
 <body>
 
+  <!-- Elevator Door Overlay -->
+  <div class="elevator-overlay" id="elevatorOverlay" aria-hidden="true">
+    <div class="elevator-door elevator-door-left"></div>
+    <div class="elevator-door elevator-door-right"></div>
+    <div class="elevator-floor-display" id="elevatorFloorDisplay">
+      <div class="floor-display-frame">
+        <span class="floor-arrow floor-arrow-up" id="floorArrowUp">▲</span>
+        <span class="floor-arrow floor-arrow-down" id="floorArrowDown">▼</span>
+        <span class="floor-number" id="floorNumber">0</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floor Indicator Sidebar -->
+  <div class="floor-indicator" id="floorIndicator" aria-label="Kat göstergesi">
+    <div class="floor-indicator-track"></div>
+    <button class="floor-btn active" data-target="#hero" data-floor="Z" aria-label="Zemin Kat - Ana Sayfa">Z</button>
+    <button class="floor-btn" data-target="#hakkimizda" data-floor="1" aria-label="1. Kat - Hakkımızda">1</button>
+    <button class="floor-btn" data-target="#hizmetler" data-floor="2" aria-label="2. Kat - Hizmetler">2</button>
+    <button class="floor-btn" data-target="#projeler" data-floor="3" aria-label="3. Kat - Referanslar">3</button>
+    <button class="floor-btn" data-target="#iletisim" data-floor="4" aria-label="4. Kat - İletişim">4</button>
+  </div>
+
+  <!-- Skip to content -->
+  <a href="#hakkimizda" class="skip-to-content">İçeriğe geç</a>
+
   <!-- NAV -->
   <nav id="navbar">
     <a href="#hero" class="nav-logo">
-      <img src="logo.png" alt="Dafsan Logo" style="height: 52px; width: auto; object-fit: contain;">
+      <img src="logo.png" alt="Dafsan Logo" class="nav-logo-img">
       <div class="nav-logo-text">
         DAFSAN ASANSÖR
         <span>Güvenli Yükseliş</span>
@@ -32,9 +113,9 @@
       <li><a href="#projeler">Referanslar</a></li>
       <li><a href="#iletisim" class="nav-cta">İletişim</a></li>
     </ul>
-    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menüyü aç/kapat" aria-expanded="false" aria-controls="navLinks">
       <span></span><span></span><span></span>
-    </div>
+    </button>
   </nav>
 
   <!-- HERO -->
@@ -59,12 +140,13 @@
       </div>
     </div>
 
-    <div class="hero-visual reveal" style="transition-delay:0.2s">
+    <div class="hero-visual reveal delay-200">
       <svg viewBox="0 0 340 480" fill="none" xmlns="http://www.w3.org/2000/svg" width="340" height="480">
         <rect x="100" y="30" width="140" height="380" rx="4" stroke="rgba(74,127,212,0.25)" stroke-width="1.5"
           fill="rgba(74,127,212,0.03)" />
         <line x1="120" y1="40" x2="120" y2="400" stroke="rgba(74,127,212,0.35)" stroke-width="2" />
         <line x1="220" y1="40" x2="220" y2="400" stroke="rgba(74,127,212,0.35)" stroke-width="2" />
+        <g class="elevator-cabin-group">
         <rect x="124" y="140" width="92" height="120" rx="3" fill="rgba(22,40,80,0.9)" stroke="rgba(74,127,212,0.6)"
           stroke-width="1.5" />
         <rect x="130" y="150" width="38" height="100" rx="2" fill="none" stroke="rgba(74,127,212,0.4)"
@@ -84,6 +166,10 @@
         <circle cx="158" cy="232" r="3" fill="rgba(255,255,255,0.2)" />
         <circle cx="170" cy="232" r="3" fill="rgba(74,127,212,0.7)" />
         <circle cx="182" cy="232" r="3" fill="rgba(255,255,255,0.2)" />
+        <rect x="123" y="139" width="94" height="122" rx="4" fill="none" stroke="rgba(74,127,212,0.4)" stroke-width="1">
+          <animate attributeName="opacity" values="1;0.3;1" dur="3s" repeatCount="indefinite" />
+        </rect>
+        </g>
         <line x1="155" y1="30" x2="155" y2="140" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"
           stroke-dasharray="4 2" />
         <line x1="170" y1="30" x2="170" y2="140" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"
@@ -111,9 +197,6 @@
           fill="rgba(138,155,191,0.5)">2</text>
         <text x="82" y="163" text-anchor="end" font-family="Barlow Condensed,sans-serif" font-size="9"
           fill="rgba(74,127,212,0.8)">3</text>
-        <rect x="123" y="139" width="94" height="122" rx="4" fill="none" stroke="rgba(74,127,212,0.4)" stroke-width="1">
-          <animate attributeName="opacity" values="1;0.3;1" dur="3s" repeatCount="indefinite" />
-        </rect>
         <text x="170" y="450" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-size="13"
           font-weight="900" fill="rgba(74,127,212,0.4)" letter-spacing="3">DAFSAN</text>
         <text x="170" y="465" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-size="9"
@@ -121,7 +204,7 @@
       </svg>
     </div>
 
-    <div class="hero-stats reveal" style="grid-column:1/-1; transition-delay:0.35s;">
+    <div class="hero-stats reveal delay-350">
       <div class="stat-item">
         <div class="stat-number">20+</div>
         <div class="stat-label">Yıl Deneyim</div>
@@ -166,7 +249,7 @@
             </svg>Periyodik Bakım</div>
         </div>
       </div>
-      <div class="about-visual reveal" style="transition-delay:0.15s">
+      <div class="about-visual reveal delay-150">
         <div class="about-card">
           <div class="about-card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
               stroke-width="2">
@@ -225,7 +308,7 @@
           <li>Engelli erişim platformları</li>
         </ul>
       </div>
-      <div class="service-card reveal" style="transition-delay:0.1s">
+      <div class="service-card reveal delay-100">
         <div class="service-number">02</div>
         <div class="service-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
             stroke-width="2">
@@ -242,7 +325,7 @@
           <li>Resmi periyodik muayene desteği</li>
         </ul>
       </div>
-      <div class="service-card reveal" style="transition-delay:0.2s">
+      <div class="service-card reveal delay-200">
         <div class="service-number">03</div>
         <div class="service-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
             stroke-width="2">
@@ -260,7 +343,7 @@
           <li>Güvenlik sistemi güncellemeleri</li>
         </ul>
       </div>
-      <div class="service-card reveal" style="transition-delay:0.0s">
+      <div class="service-card reveal">
         <div class="service-number">04</div>
         <div class="service-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
             stroke-width="2">
@@ -276,7 +359,7 @@
           <li>Sözleşmeli öncelikli servis</li>
         </ul>
       </div>
-      <div class="service-card reveal" style="transition-delay:0.1s">
+      <div class="service-card reveal delay-100">
         <div class="service-number">05</div>
         <div class="service-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
             stroke-width="2">
@@ -294,7 +377,7 @@
           <li>Güçlendirilmiş kabin yapısı</li>
         </ul>
       </div>
-      <div class="service-card reveal" style="transition-delay:0.2s">
+      <div class="service-card reveal delay-200">
         <div class="service-number">06</div>
         <div class="service-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
             stroke-width="2">
@@ -319,8 +402,7 @@
         <div class="section-tag">Referanslar</div>
         <h2 class="section-title">TAMAMLANAN <span class="accent">PROJELER</span></h2>
       </div>
-      <p class="reveal"
-        style="max-width:360px; font-size:0.88rem; color:var(--text-muted); line-height:1.7; transition-delay:0.1s">
+      <p class="reveal projects-intro-desc delay-100">
         Farklı sektör ve proje tiplerinde hayata geçirdiğimiz bazı referans çalışmalarımız.
       </p>
     </div>
@@ -331,19 +413,19 @@
         <p>16 katlı rezidans yapısı için 4 adet MRL asansör kurulumu ve 5 yıllık bakım sözleşmesi.</p>
         <div class="project-card-meta"><span>4 Asansör</span><span>2023</span></div>
       </div>
-      <div class="project-card reveal" style="transition-delay:0.1s">
+      <div class="project-card reveal delay-100">
         <div class="project-card-badge">Ticari</div>
         <h4>AVM & Ofis Kulesi</h4>
         <p>12 katlı ofis-AVM karması projede panoramik ve standart yolcu asansörleri kurulumu.</p>
         <div class="project-card-meta"><span>6 Asansör</span><span>2022</span></div>
       </div>
-      <div class="project-card reveal" style="transition-delay:0.2s">
+      <div class="project-card reveal delay-200">
         <div class="project-card-badge">Endüstriyel</div>
         <h4>Üretim Tesisi</h4>
         <p>3.000 kg kapasiteli 2 adet endüstriyel yük asansörü kurulumu ve modernizasyonu.</p>
         <div class="project-card-meta"><span>2 Asansör</span><span>2023</span></div>
       </div>
-      <div class="project-card reveal" style="transition-delay:0.3s">
+      <div class="project-card reveal delay-300">
         <div class="project-card-badge">Modernizasyon</div>
         <h4>Hastane Yenileme</h4>
         <p>Özel hastanede 8 asansörün tam modernizasyonu; kabin, kapı ve kontrol sistemleri.</p>
@@ -360,9 +442,8 @@
     </div>
     <div class="contact-grid">
       <div class="reveal">
-        <h3
-          style="font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:1.2rem;text-transform:uppercase;letter-spacing:0.08em;margin-bottom:28px;color:var(--off-white)">
-          İletişim Bilgileri</h3>
+        <h3 class="contact-info-title">İletişim Bilgileri</h3>
+        <address class="contact-address">
         <div class="contact-item">
           <div class="contact-item-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
               stroke="currentColor" stroke-width="2">
@@ -372,8 +453,7 @@
           <div>
             <div class="contact-item-label">Telefon</div>
             <div class="contact-item-value"><a href="tel:+905397812172">0539 781 21 72</a></div>
-            <div class="contact-item-value" style="font-size:0.82rem;margin-top:3px;opacity:0.6">7/24 Acil Servis Hattı
-            </div>
+            <div class="contact-item-value contact-item-sub">7/24 Acil Servis Hattı</div>
           </div>
         </div>
         <div class="contact-item">
@@ -408,21 +488,20 @@
           <div>
             <div class="contact-item-label">Çalışma Saatleri</div>
             <div class="contact-item-value">Pzt – Cmt: 08:00 – 18:00</div>
-            <div class="contact-item-value" style="font-size:0.82rem;margin-top:3px;opacity:0.6">Acil arıza hattımız
-              7/24 aktiftir</div>
+            <div class="contact-item-value contact-item-sub">Acil arıza hattımız 7/24 aktiftir</div>
           </div>
         </div>
-
+        </address>
       </div>
 
-      <div class="contact-form reveal" style="transition-delay:0.15s">
+      <div class="contact-form reveal delay-150">
         <h3>Teklif & Bilgi Talebi</h3>
         <form action="https://formsubmit.co/bilgi@dafsanasansor.com.tr" method="POST">
           <div class="form-row">
             <div class="form-group"><label>Ad Soyad</label><input type="text" name="name" placeholder="Adınız Soyadınız"
                 required></div>
             <div class="form-group"><label>Telefon</label><input type="tel" name="phone" placeholder="+90 5xx xxx xx xx"
-                required></div>
+                pattern="[0-9+\s]{10,15}" title="Geçerli bir telefon numarası giriniz" required></div>
           </div>
           <div class="form-group"><label>E-posta</label><input type="email" name="email" placeholder="ornek@email.com"
               required></div>
@@ -442,8 +521,9 @@
               placeholder="Proje detaylarınızı, bina kat sayısını veya ihtiyaçlarınızı kısaca belirtebilirsiniz..."
               required></textarea></div>
           <input type="hidden" name="_next" value="https://www.dafsanasansor.com.tr">
-          <button type="submit" class="btn-primary" style="width:100%;padding:15px;font-size:0.9rem">Talep
-            Gönder</button>
+          <input type="hidden" name="_subject" value="Yeni Form Talebi - Dafsan Asansör">
+          <input type="hidden" name="_captcha" value="true">
+          <button type="submit" class="btn-primary form-submit-btn">Talep Gönder</button>
         </form>
       </div>
     </div>
@@ -457,22 +537,7 @@
         <p>2005 yılından bu yana güvenli, konforlu ve uzun ömürlü asansör çözümleri sunuyoruz. Müşteri memnuniyeti ve
           güvenlik her zaman önceliğimizdir.</p>
         <div class="social-links">
-          <a href="#" class="social-icon" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24"
-              fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
-            </svg></a>
-          <a href="#" class="social-icon" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24"
-              fill="none" stroke="currentColor" stroke-width="2">
-              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-            </svg></a>
-          <a href="#" class="social-icon" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24"
-              fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
-              <rect x="2" y="9" width="4" height="12"></rect>
-              <circle cx="4" cy="4" r="2"></circle>
-            </svg></a>
+          <!-- Sosyal medya hesaplarınızı açtığınızda href değerlerini güncelleyin -->
         </div>
       </div>
       <div class="footer-col">
@@ -501,22 +566,23 @@
     </div>
   </footer>
 
-  <script src="script.js" defer></script>
-
   <!-- WhatsApp Button -->
-  <a href="https://wa.me/905397812172" class="whatsapp-btn" target="_blank" aria-label="WhatsApp İletişim">
+  <a href="https://wa.me/905397812172" class="whatsapp-btn" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp İletişim" title="WhatsApp ile yazın">
     <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
       <path
         d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.015c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z" />
     </svg>
   </a>
+
   <!-- COOKIE CONSENT -->
   <div id="cookieConsent" class="cookie-consent">
     <p>Web sitemizde daha iyi bir deneyim yaşamanız için ve istatistik amaçlı olarak Çerezler (Cookies) kullanıyoruz. Sitemizi kullanmaya devam etmeniz, çerez kullanımımızı kabul ettiğiniz anlamına gelir.</p>
     <div class="cookie-btns">
-      <button id="acceptCookies" class="btn-primary" style="padding: 10px 24px; font-size: 0.8rem; border: none; cursor: pointer;">Anladım ve Kabul Ediyorum</button>
+      <button id="acceptCookies" class="btn-primary cookie-accept-btn">Anladım ve Kabul Ediyorum</button>
     </div>
   </div>
+
+  <script src="script.js" defer></script>
 </body>
 
 </html>
